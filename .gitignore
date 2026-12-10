@@ -1,0 +1,7 @@
+# Deny by default. Only these five files are authorised.
+*
+!/.gitignore
+!/README.md
+!/USAGE.md
+!/ProductMark.tsx
+!/product-mark.css
